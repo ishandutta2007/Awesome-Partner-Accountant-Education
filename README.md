@@ -6,7 +6,7 @@
 
 [![Awesome](https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github)](https://github.com/ishandutta2007/Awesome-Awesome-Awesome)
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/jc4xtF58Ve)
-[![GitHub Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Partner-Accountant-Education?style=flat-square&logo=github)](https://github.com/ishandutta2007/Awesome-Partner-Accountant-Education/stargazers)
+[![GitHub_Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Partner-Accountant-Education?style=flat-square&logo=github)](https://github.com/ishandutta2007/Awesome-Partner-Accountant-Education/stargazers)
 [![GitHub Forks](https://img.shields.io/github/forks/ishandutta2007/Awesome-Partner-Accountant-Education?style=flat-square&logo=github)](https://github.com/ishandutta2007/Awesome-Partner-Accountant-Education/network)
 [![GitHub Issues](https://img.shields.io/github/issues/ishandutta2007/Awesome-Partner-Accountant-Education?style=flat-square&logo=github)](https://github.com/ishandutta2007/Awesome-Partner-Accountant-Education/issues)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://opensource.org/licenses/MIT)
@@ -72,7 +72,7 @@ The **online course & LMS market** is estimated at **$18–25B globally (2024)**
 
 ## Open-Source GitHub Projects 🌟
 
-| Project | Stars | Description | License | Best For |
+| Project | GitHub_Stars | Description | License | Best For |
 |---------|-------|-------------|---------|----------|
 | **[frappe/lms](https://github.com/frappe/lms)** | [![GitHub Repo stars](https://img.shields.io/github/stars/frappe/lms?style=social)](https://github.com/frappe/lms/stargazers) | Easy-to-use, 100% open-source LMS built on Frappe Framework (Python/JS). Multi-tenant, course builder, quizzes, certificates, payments, mobile app. | MIT | Organizations wanting a full-featured, extensible ERP-integrated LMS |
 | **[learnhouse/learnhouse](https://github.com/learnhouse/learnhouse)** | [![GitHub Repo stars](https://img.shields.io/github/stars/learnhouse/learnhouse?style=social)](https://github.com/learnhouse/learnhouse/stargazers) | Next-gen platform with courses, Notion-like block editor, AI-generated interactive elements, real code execution (30+ langs), auto-grading, analytics. CLI-driven self-hosting. | AGPL-3.0 | Educators wanting modern UX, code execution, and CLI ops |
@@ -84,8 +84,8 @@ The **online course & LMS market** is estimated at **$18–25B globally (2024)**
 | **[pacewisdomhq/TutorLoom](https://github.com/pacewisdomhq/TutorLoom)** | [![GitHub Repo stars](https://img.shields.io/github/stars/pacewisdomhq/TutorLoom?style=social)](https://github.com/pacewisdomhq/TutorLoom/stargazers) | Multi-tenant LMS (Apache-2.0): Django REST API, React/TS frontend, Flutter mobile. Batches, CSV onboarding, grading queue, guided roadmap, PDF certs, OpenAPI 3. | Apache-2.0 | Training institutes needing multi-tenant isolation & documented API |
 | **[veolms/veolms](https://github.com/veolms/veolms)** | [![GitHub Repo stars](https://img.shields.io/github/stars/veolms/veolms?style=social)](https://github.com/veolms/veolms/stargazers) | Clean, self-hostable LMS (AGPL-3.0): React frontend, Fastify API. Courses, video lessons, quizzes, discussions, notes, notifications, payments, coupons. | AGPL-3.0 | Educators wanting modern, adaptable AGPL platform |
 
-> **Sorting**: Table sorted by **GitHub Stars (descending)** — most popular/community-backed projects first.  
-> **Badge**: Each star badge links directly to the repo's stargazers page.
+> **Sorting**: Table sorted by **GitHub_Stars (descending)** — most popular/community-backed projects first.  
+> **Badge**: Each Stars_Badge links directly to the repo's stargazers page.
 
 ### Additional Strong Open-Source Options
 
@@ -102,7 +102,7 @@ The **online course & LMS market** is estimated at **$18–25B globally (2024)**
 
 1. **Fork** the repo.
 2. **Add/edit entries** in `README.md` (follow existing format).
-3. **Include**: name, link, 1–2 sentence description, pricing/free tier specifics, company size (for SaaS), stars (for OSS), and whether it's SaaS or open-source.
+3. **Include**: name, link, 1–2 sentence description, pricing/free tier specifics, company size (for SaaS), GitHub_Stars (for OSS), and whether it's SaaS or open-source.
 4. **Submit PR** with a short explanation.
 
 Star the repo ⭐ if you find it useful!
